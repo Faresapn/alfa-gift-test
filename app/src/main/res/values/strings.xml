@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">Programme</string>
+
+    <!-- Home -->
+    <string name="home_title">Programme</string>
+    <string name="category_popular">Popular</string>
+    <string name="category_now_playing">Now playing</string>
+    <string name="category_top_rated">Top rated</string>
+    <string name="category_upcoming">Upcoming</string>
+    <string name="offline_line">Offline. Showing movies saved on this phone.</string>
+    <string name="loading_more">Loading more movies</string>
+    <plurals name="end_of_list">
+        <item quantity="one">End of list, %d movie</item>
+        <item quantity="other">End of list, %d movies</item>
+    </plurals>
+    <string name="append_error">Couldn\'t load more movies.</string>
+    <string name="stale_list">Couldn\'t refresh, so this is the list saved earlier.</string>
+    <string name="empty_title">No movies in this list</string>
+    <string name="empty_body">TMDB returned an empty list. Pull down to check again.</string>
+    <string name="release_tba">Date not set</string>
+    <string name="not_rated">Not rated yet</string>
+
+    <!-- Detail -->
+    <string name="back">Back</string>
+    <string name="section_synopsis">Synopsis</string>
+    <string name="section_trailer">Trailer</string>
+    <string name="section_reviews">Reviews</string>
+    <string name="no_synopsis">TMDB has no synopsis for this movie.</string>
+    <string name="no_trailer">TMDB has no trailer for this movie.</string>
+    <string name="trailer_offline">Connect to the internet to play the trailer.</string>
+    <string name="watch_on_youtube">Watch on YouTube</string>
+    <string name="play_trailer">Play trailer</string>
+    <string name="stat_score">TMDB score</string>
+    <string name="stat_votes">Votes</string>
+    <string name="stat_status">Status</string>
+    <string name="stat_unknown">Unknown</string>
+    <string name="released_on">Released %1$s</string>
+    <string name="no_reviews">Nobody has reviewed this movie on TMDB yet.</string>
+    <plurals name="more_reviews">
+        <item quantity="one">Show %d more review</item>
+        <item quantity="other">Show %d more reviews</item>
+    </plurals>
+    <string name="reviews_error">Couldn\'t load more reviews.</string>
+    <string name="read_more">Read more</string>
+    <string name="read_less">Show less</string>
+    <string name="stale_detail">Couldn\'t reach TMDB, so these details are from your last visit.</string>
+
+    <!-- Errors: cause first, then what to do. -->
+    <string name="retry">Try again</string>
+    <string name="error_offline_title">No internet connection</string>
+    <string name="error_offline_body">Nothing from this page is saved on your phone yet. It loads by itself once you\'re back online.</string>
+    <string name="error_timeout_title">TMDB didn\'t respond</string>
+    <string name="error_timeout_body">The request waited 20 seconds without an answer. On a slow connection, a second try usually works.</string>
+    <string name="error_auth_title">TMDB rejected the API key</string>
+    <string name="error_auth_body">Check TMDB_API_KEY in local.properties, then rebuild the app.</string>
+    <string name="error_not_found_title">Movie not found</string>
+    <string name="error_not_found_body">TMDB has no entry for this movie any more.</string>
+    <string name="error_server_title">TMDB server error</string>
+    <string name="error_server_body">TMDB answered with error %1$d, so the problem is on their side. Try again in a few minutes.</string>
+    <string name="error_unknown_title">Couldn\'t read TMDB\'s response</string>
+    <string name="error_unknown_body">The data came back in a format the app doesn\'t understand. Try again, and if it keeps happening, update the app.</string>
+</resources>
